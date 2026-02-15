@@ -1799,10 +1799,6 @@ header .menu-items2 .contact-shop{
         grid-column: span 1;
     }
 
-    .info-prints p{
-        text-transform: capitalize;
-    }
-
 }
 
 .footer-shop{
