@@ -61,7 +61,7 @@ header .menu-items .internship{
     padding: 0 3.5rem;
     font-size: clamp(1rem, -1.75rem + 7.3333vw, 1rem);
 }
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
    .internship{
        display: none;
    } 
@@ -96,7 +96,7 @@ header .menu-items .internship{
     position: relative;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     header .logo{
         margin-left: 2rem;
     }
@@ -229,7 +229,7 @@ ul{
     color: var(--dark-color);
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
 
     header .logo a{
         font-size: clamp(1.1rem, 3vw, 1.5rem);
@@ -335,7 +335,7 @@ ul{
     right:4rem;
     transform: scale(2) rotate(180deg);
 }
-@media(max-width:480px) {
+@media(max-width:600px) {
     .card-slider {
         height: 60vh;
     }
@@ -434,7 +434,7 @@ ul{
     display: flex;
 }
 
-@media(max-width:480px) {
+@media(max-width:600px) {
     .card-slider .item a.title{
         font-size: clamp(2rem, 9vw, 3.5rem);
     }
@@ -513,7 +513,7 @@ ul{
     font-style: italic;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .about{
         padding-top: 9rem;
     }
@@ -572,7 +572,7 @@ ul{
 .col{
     height: 100%;
 }
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .row{
         gap: none;
         -webkit-backdrop-filter: blur(8px); 
@@ -615,7 +615,7 @@ ul{
     width: 30%;
     height: fit-content;
 }
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .img-container{
         width: 60%;
         margin-bottom: 1.5rem;
@@ -701,7 +701,7 @@ ul{
     color: var(--soft-accent-color);
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .col:nth-child(1){
         display: grid;
         flex-direction: column;
@@ -843,7 +843,7 @@ ul{
     text-align: center;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .exp-head{
         padding: 3.5rem 0;
     }
@@ -970,7 +970,7 @@ ul{
     width: 50%;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .notice{
         overflow: hidden;
     }
@@ -1143,7 +1143,7 @@ a.view_link {
     overflow:scroll;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .nav-projects{
         margin-top: 0;
         padding-top: 0;
@@ -1247,7 +1247,7 @@ a.view_link {
     font-weight: lighter;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .footer-wrapper{
         display: flex;
         flex-direction: column;
@@ -1302,7 +1302,7 @@ a.view_link {
 }
 
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .map{
         display: none;
     }
@@ -1320,7 +1320,7 @@ a.view_link {
     margin: 0 0 10vh 0;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .sections{
         width: 100%;
         left: 0;
@@ -1410,7 +1410,7 @@ a.view_link {
     text-transform: uppercase;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .copy h1{
         font-size: clamp(2rem, 6vw, 3.5rem);
     }
@@ -1492,7 +1492,7 @@ a.view_link {
     transition: all 0.5s ease-in-out 1s;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .copy-display{
         height: 40vh;
     }
@@ -1537,7 +1537,7 @@ a.view_link {
     overflow: hidden;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .modal-content {
         width: 100%;
     }
@@ -1733,7 +1733,7 @@ header .menu-items2 .contact-shop{
     object-fit: cover;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     header{
         position: sticky;
         top: 0;
@@ -1889,7 +1889,7 @@ header .menu-items2 .contact-shop{
     padding-left: 2rem;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .page-product{
         display: flex;
         flex-direction: column;
@@ -1942,7 +1942,7 @@ header .menu-items2 .contact-shop{
     gap:0.5rem;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
     .pp-XM4VETAF6SJRA, .pp-MLEZFY9M7R4VE, .pp-H8LYVDHXCD732, .pp-H6KH2AZEKSNCJ, .pp-YMKQLBV89USJ2, .pp-5QRPWGX82KGWL {
         min-width: 7rem;
         height: 2rem;
@@ -2009,7 +2009,7 @@ header .menu-items2 .contact-shop{
     transition: all 0.5s ease;
 }
 
-@media screen and (max-width: 480px) { 
+@media screen and (max-width: 600px) { 
     .thanks{ padding: 0 4rem;
         height: 88vh;
     overflow:hidden; 
@@ -2059,14 +2059,14 @@ header .menu-items2 .contact-shop{
     font-weight: 500;
 }
 
-@media(max-width:480px) {
+@media(max-width:600px) {
     .marquee-pop-up{
         font-size: clamp(1.1rem, 3vw, 1.5rem);
         font-weight: normal;
-        top:0;
+        top:auto;
     }
 
-.marquee-pop-up p {
+    .marquee-pop-up p {
     font-weight: 600;
 }
 }
